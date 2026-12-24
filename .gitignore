@@ -1,0 +1,35 @@
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env.local
+
+# Vercel
+.vercel
+frontend/.vercel
+
+# Python
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+frontend/AGENTS.md
+frontend/CLAUDE.md
+
+# Local Runtime Database & Uploaded Storage
+backend/veridexa.db
+backend/storage/documents/*
+backend/storage/reports/*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
