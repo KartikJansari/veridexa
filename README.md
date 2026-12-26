@@ -186,3 +186,7 @@ Serves the frontend on port `3000` and the backend on port `8000` with a persist
 cd backend
 ..\.venv\Scripts\python.exe -m unittest discover -s tests -p "test_*.py" -v
 ```
+
+---
+
+Copyright © 2026 Kartik Jansari. All rights reserved.
