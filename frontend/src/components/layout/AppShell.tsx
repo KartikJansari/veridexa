@@ -1,6 +1,7 @@
 'use client';
 
 import React, { ReactNode } from 'react';
+import Link from 'next/link';
 import { Sidebar } from './Sidebar';
 import { TopNav } from './TopNav';
 
@@ -37,6 +38,18 @@ export function AppShell({ children }: AppShellProps) {
             {children}
           </div>
         </main>
+        <footer className="relative z-10 border-t border-white/[0.06] px-6 md:px-8 py-4">
+          <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-zinc-500">
+            <Link
+              href="/COPYRIGHT.md"
+              target="_blank"
+              className="text-zinc-500 hover:text-[#c6f99d] transition-colors"
+              aria-label="Open the VeriDexa COPYRIGHT.md file"
+            >
+              Copyright © 2026 Kartik Jansari. All rights reserved.
+            </Link>
+          </div>
+        </footer>
       </div>
     </div>
   );

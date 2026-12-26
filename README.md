@@ -189,4 +189,4 @@ cd backend
 
 ---
 
-Copyright © 2026 Kartik Jansari. All rights reserved.
+[Copyright © 2026 Kartik Jansari. All rights reserved.](COPYRIGHT.md)
